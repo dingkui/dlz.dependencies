@@ -18,7 +18,7 @@
 
         <!-- Swagger 相关 -->
         <swagger.version>2.10.5</swagger.version>
-        <swagger.models.version>1.6.2</swagger.models.version>
+        <swagger.models.version>1.6.11</swagger.models.version>
         <knife4j.version>2.0.9</knife4j.version>
 
         <!-- MyBatis Plus 相关 -->
