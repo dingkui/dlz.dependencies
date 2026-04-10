@@ -6,7 +6,7 @@
     <groupId>top.dlzio</groupId>
     <artifactId>dlz.dependencies</artifactId>
     <packaging>pom</packaging>
-    <version>2.6.12</version><!--RootVer-->
+    <version>2.6.12-1</version><!--RootVer-->
     <description>dlz统一版本配置</description>
 
     <name>dlz.dependencies</name>
